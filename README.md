@@ -1,23 +1,19 @@
 # STM32F103RC Embedded Systems Labs
 
-Selected coursework reports on embedded C, peripheral configuration, debugging, and system integration using STM32CubeIDE and Renode. The reports document software verification in a simulated environment.
+**Embedded C coursework | STM32CubeIDE | Renode simulation**
+
+Three lab reports documenting register-level peripheral configuration, debugging, and integration on the STM32F103RC. Each report includes implementation notes, debugger evidence, and software test results.
 
 ## Reports
 
-| Lab | Focus | What is demonstrated |
+| Report | Engineering focus | Verification shown in the report |
 | --- | --- | --- |
-| 6 — Analog and Digital Interface | ADC, DMA, and signal-processing logic | Single-channel ADC conversion, LM35 temperature calculations, multi-channel ADC configuration, simulated circular DMA buffering, a software DAC model, ADC-to-DAC loopback, and a timer-triggered acquisition/reporting exercise. |
-| 7 — STM32 Temperature Monitor | Monitoring and control integration | Startup and memory-map inspection, GPIO traffic-light control, USART/DMA logic, timer/PWM/watchdog tests, and an integrated temperature monitor with alarm, fan-duty control, and status reporting. |
-| 8 — STM32 Smart Night Lamp | Multi-peripheral application | GPIO and button handling, EXTI, USART/DMA, timer-driven PWM, ADC light-level processing, and automatic/manual lamp control in an integrated software test. |
+| [Lab 6 — Analog and Digital Interface](ES24%20-%206%20-202480090101_QUANG_TRUNG.pdf) | ADC acquisition, LM35 temperature conversion, DMA configuration, and signal-processing logic | Five ADC conversion cases and 12 software ADC-to-DAC loopback cases; DAC output is modeled in software. |
+| [Lab 7 — STM32 Temperature Monitor](ES24-7-202480090101.pdf) | GPIO/EXTI, USART/DMA, timer/PWM/watchdog, and integrated temperature monitoring | Software checks of alarm decisions, status reporting, and fan PWM duty-cycle calculations. |
+| [Lab 8 — STM32 Smart Night Lamp](ES24%20-%208%20-%20202480090101.pdf) | GPIO/EXTI, UART/DMA, timer-driven PWM, ADC light sensing, and automatic/manual lamp control | Eight integrated software test scenarios in the Renode environment. |
 
-## Verification approach
+## Verification scope
 
-The reports use register inspection, debugger state, screenshots, and predefined software test cases to compare observed values with expected behavior. They distinguish configuration and algorithm checks from physical peripheral measurements.
+The reports compare expected values with register views, debugger variables, screenshots, and predefined test cases. Results are from STM32CubeIDE and Renode-based simulation. The STM32F103RC has no integrated DAC, so Lab 6 uses a software DAC model. Simulated PASS results do not establish physical sensor accuracy, electrical waveforms, or real hardware timing.
 
-## Scope and limitations
-
-The results were obtained with STM32CubeIDE and Renode-based simulation. The DAC behavior in Lab 6 is modeled in software because STM32F103RC has no integrated DAC. Simulated PASS flags do not establish physical ADC accuracy, DMA transfer timing, UART waveforms, PWM output, or sensor behavior on a development board. Source code is not included in this repository at present.
-
-## Repository status
-
-The three PDF reports are pending upload. Links will be added after the files appear in the repository.
+**Repository contents:** PDF reports only. Firmware source code is not included at present.
