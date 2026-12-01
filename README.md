@@ -1,22 +1,18 @@
-# STM32 Embedded Systems Labs (5–8)
+# STM32F103RC Embedded Systems Labs
 
-A set of coursework reports on the STM32F103RC microcontroller. The work covers timer control, analog and digital interfaces, temperature monitoring, and an integrated smart night lamp. Experiments were developed with STM32CubeIDE and evaluated using debugging and Renode simulation.
+Two coursework reports documenting peripheral configuration and debugging on the STM32F103RC. The experiments use STM32CubeIDE and Renode simulation.
 
-## Lab overview
+## Selected labs
 
 | Lab | Focus |
 | --- | --- |
-| 5 | SysTick and timer interfaces, delays, and LED control |
-| 6 | ADC and digital/analog interfacing |
-| 7 | Temperature monitoring and STM32 peripheral integration |
-| 8 | Smart night lamp integrating GPIO, interrupts, UART, DMA, timers, PWM, and ADC |
+| 6 — Analog and Digital Interface | ADC acquisition and digital/analog interfacing; register configuration, debugging, and result verification. |
+| 8 — Smart Night Lamp | Integration of GPIO, external interrupts, UART, DMA, timers, PWM, and ADC in a simulated lamp application. |
 
-## What the reports show
+## Evidence and scope
 
-- Register-level configuration and peripheral behavior on STM32F103RC.
-- Debugger observations, measured or simulated results, and screenshots.
-- Explanations of design choices and limitations for each lab.
+The reports document implementation steps, debugger observations, and screenshots. They describe coursework experiments rather than production firmware. Source code is not included in this repository at present.
 
-## Repository status
+## Status
 
-The PDF reports are being added to this repository. Source code is not included at present. These are course exercises, not a production firmware release.
+The two PDF reports are being uploaded. Links will be added here after the files appear in the repository.
